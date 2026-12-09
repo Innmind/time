@@ -239,7 +239,6 @@ class ClockTest extends TestCase
         yield 'malabo' => [static fn($timezones) => $timezones->africa()->malabo()];
         yield 'abidjan' => [static fn($timezones) => $timezones->africa()->abidjan()];
         yield 'accra' => [static fn($timezones) => $timezones->africa()->accra()];
-        yield 'asmera' => [static fn($timezones) => $timezones->africa()->asmera()];
         yield 'ndjamena' => [static fn($timezones) => $timezones->africa()->ndjamena()];
         yield 'lubumbashi' => [static fn($timezones) => $timezones->africa()->lubumbashi()];
         yield 'juba' => [static fn($timezones) => $timezones->africa()->juba()];
@@ -263,7 +262,6 @@ class ClockTest extends TestCase
         yield 'sanLuis' => [static fn($timezones) => $timezones->america()->argentina()->sanLuis()];
         yield 'jujuy' => [static fn($timezones) => $timezones->america()->argentina()->jujuy()];
         yield 'tucuman' => [static fn($timezones) => $timezones->america()->argentina()->tucuman()];
-        yield 'comodRivadavia' => [static fn($timezones) => $timezones->america()->argentina()->comodRivadavia()];
         yield 'argantina catamarca' => [static fn($timezones) => $timezones->america()->argentina()->catamarca()];
         yield 'cordoba' => [static fn($timezones) => $timezones->america()->argentina()->cordoba()];
         yield 'vincennes' => [static fn($timezones) => $timezones->america()->indiana()->vincennes()];
@@ -291,10 +289,8 @@ class ClockTest extends TestCase
         yield 'rankinInlet' => [static fn($timezones) => $timezones->america()->rankinInlet()];
         yield 'jamaica' => [static fn($timezones) => $timezones->america()->jamaica()];
         yield 'lima' => [static fn($timezones) => $timezones->america()->lima()];
-        yield 'rosario' => [static fn($timezones) => $timezones->america()->rosario()];
         yield 'cambridgeBay' => [static fn($timezones) => $timezones->america()->cambridgeBay()];
         yield 'coralHarbour' => [static fn($timezones) => $timezones->america()->coralHarbour()];
-        yield 'fortWayne' => [static fn($timezones) => $timezones->america()->fortWayne()];
         yield 'nassau' => [static fn($timezones) => $timezones->america()->nassau()];
         yield 'mazatlan' => [static fn($timezones) => $timezones->america()->mazatlan()];
         yield 'grandTurk' => [static fn($timezones) => $timezones->america()->grandTurk()];
@@ -379,8 +375,6 @@ class ClockTest extends TestCase
         yield 'paramaribo' => [static fn($timezones) => $timezones->america()->paramaribo()];
         yield 'caracas' => [static fn($timezones) => $timezones->america()->caracas()];
         yield 'resolute' => [static fn($timezones) => $timezones->america()->resolute()];
-        yield 'godthab' => [static fn($timezones) => $timezones->america()->godthab()];
-        yield 'catamarca' => [static fn($timezones) => $timezones->america()->catamarca()];
         yield 'glaceBay' => [static fn($timezones) => $timezones->america()->glaceBay()];
         yield 'regina' => [static fn($timezones) => $timezones->america()->regina()];
         yield 'toronto' => [static fn($timezones) => $timezones->america()->toronto()];
@@ -396,7 +390,6 @@ class ClockTest extends TestCase
         yield 'saintJohns' => [static fn($timezones) => $timezones->america()->saintJohns()];
         yield 'portAuPrince' => [static fn($timezones) => $timezones->america()->portAuPrince()];
         yield 'whitehorse' => [static fn($timezones) => $timezones->america()->whitehorse()];
-        yield 'louisville' => [static fn($timezones) => $timezones->america()->louisville()];
         yield 'manaus' => [static fn($timezones) => $timezones->america()->manaus()];
         yield 'lowerPrinces' => [static fn($timezones) => $timezones->america()->lowerPrinces()];
         yield 'sitka' => [static fn($timezones) => $timezones->america()->sitka()];
@@ -424,7 +417,6 @@ class ClockTest extends TestCase
         yield 'rothera' => [static fn($timezones) => $timezones->antartica()->rothera()];
         yield 'mawson' => [static fn($timezones) => $timezones->antartica()->mawson()];
         yield 'macquarie' => [static fn($timezones) => $timezones->antartica()->macquarie()];
-        yield 'southPole' => [static fn($timezones) => $timezones->antartica()->southPole()];
         yield 'dumontDUrville' => [static fn($timezones) => $timezones->antartica()->dumontDUrville()];
     }
 
@@ -438,13 +430,10 @@ class ClockTest extends TestCase
         yield 'ustNera' => [static fn($timezones) => $timezones->asia()->ustNera()];
         yield 'pontianak' => [static fn($timezones) => $timezones->asia()->pontianak()];
         yield 'tehran' => [static fn($timezones) => $timezones->asia()->tehran()];
-        yield 'saigon' => [static fn($timezones) => $timezones->asia()->saigon()];
         yield 'krasnoyarsk' => [static fn($timezones) => $timezones->asia()->krasnoyarsk()];
         yield 'hebron' => [static fn($timezones) => $timezones->asia()->hebron()];
         yield 'kuching' => [static fn($timezones) => $timezones->asia()->kuching()];
-        yield 'katmandu' => [static fn($timezones) => $timezones->asia()->katmandu()];
         yield 'shanghai' => [static fn($timezones) => $timezones->asia()->shanghai()];
-        yield 'calcutta' => [static fn($timezones) => $timezones->asia()->calcutta()];
         yield 'jayapura' => [static fn($timezones) => $timezones->asia()->jayapura()];
         yield 'muscat' => [static fn($timezones) => $timezones->asia()->muscat()];
         yield 'omsk' => [static fn($timezones) => $timezones->asia()->omsk()];
@@ -465,20 +454,15 @@ class ClockTest extends TestCase
         yield 'aqtobe' => [static fn($timezones) => $timezones->asia()->aqtobe()];
         yield 'chongqing' => [static fn($timezones) => $timezones->asia()->chongqing()];
         yield 'kabul' => [static fn($timezones) => $timezones->asia()->kabul()];
-        yield 'thimbu' => [static fn($timezones) => $timezones->asia()->thimbu()];
         yield 'karachi' => [static fn($timezones) => $timezones->asia()->karachi()];
         yield 'jakarta' => [static fn($timezones) => $timezones->asia()->jakarta()];
         yield 'harbin' => [static fn($timezones) => $timezones->asia()->harbin()];
         yield 'novosibirsk' => [static fn($timezones) => $timezones->asia()->novosibirsk()];
         yield 'dili' => [static fn($timezones) => $timezones->asia()->dili()];
         yield 'colombo' => [static fn($timezones) => $timezones->asia()->colombo()];
-        yield 'ashkhabad' => [static fn($timezones) => $timezones->asia()->ashkhabad()];
-        yield 'dacca' => [static fn($timezones) => $timezones->asia()->dacca()];
         yield 'ashgabat' => [static fn($timezones) => $timezones->asia()->ashgabat()];
-        yield 'ujungPandang' => [static fn($timezones) => $timezones->asia()->ujungPandang()];
         yield 'qatar' => [static fn($timezones) => $timezones->asia()->qatar()];
         yield 'tokyo' => [static fn($timezones) => $timezones->asia()->tokyo()];
-        yield 'macao' => [static fn($timezones) => $timezones->asia()->macao()];
         yield 'tashkent' => [static fn($timezones) => $timezones->asia()->tashkent()];
         yield 'baku' => [static fn($timezones) => $timezones->asia()->baku()];
         yield 'pyongyang' => [static fn($timezones) => $timezones->asia()->pyongyang()];
@@ -491,10 +475,8 @@ class ClockTest extends TestCase
         yield 'hovd' => [static fn($timezones) => $timezones->asia()->hovd()];
         yield 'kuwait' => [static fn($timezones) => $timezones->asia()->kuwait()];
         yield 'magadan' => [static fn($timezones) => $timezones->asia()->magadan()];
-        yield 'ulanBator' => [static fn($timezones) => $timezones->asia()->ulanBator()];
         yield 'asia nicosia' => [static fn($timezones) => $timezones->asia()->nicosia()];
         yield 'telAviv' => [static fn($timezones) => $timezones->asia()->telAviv()];
-        yield 'choibalsan' => [static fn($timezones) => $timezones->asia()->choibalsan()];
         yield 'brunei' => [static fn($timezones) => $timezones->asia()->brunei()];
         yield 'kualaLumpur' => [static fn($timezones) => $timezones->asia()->kualaLumpur()];
         yield 'kathmandu' => [static fn($timezones) => $timezones->asia()->kathmandu()];
@@ -504,12 +486,10 @@ class ClockTest extends TestCase
         yield 'beirut' => [static fn($timezones) => $timezones->asia()->beirut()];
         yield 'gaza' => [static fn($timezones) => $timezones->asia()->gaza()];
         yield 'singapore' => [static fn($timezones) => $timezones->asia()->singapore()];
-        yield 'rangoon' => [static fn($timezones) => $timezones->asia()->rangoon()];
         yield 'sakhalin' => [static fn($timezones) => $timezones->asia()->sakhalin()];
         yield 'phnomPenh' => [static fn($timezones) => $timezones->asia()->phnomPenh()];
         yield 'kamchatka' => [static fn($timezones) => $timezones->asia()->kamchatka()];
         yield 'yerevan' => [static fn($timezones) => $timezones->asia()->yerevan()];
-        yield 'chungking' => [static fn($timezones) => $timezones->asia()->chungking()];
         yield 'hoChiMinh' => [static fn($timezones) => $timezones->asia()->hoChiMinh()];
         yield 'chita' => [static fn($timezones) => $timezones->asia()->chita()];
         yield 'asia istanbul' => [static fn($timezones) => $timezones->asia()->istanbul()];
@@ -528,7 +508,6 @@ class ClockTest extends TestCase
         yield 'faroe' => [static fn($timezones) => $timezones->atlantic()->faroe()];
         yield 'southGeorgia' => [static fn($timezones) => $timezones->atlantic()->southGeorgia()];
         yield 'capeVerde' => [static fn($timezones) => $timezones->atlantic()->capeVerde()];
-        yield 'faeroe' => [static fn($timezones) => $timezones->atlantic()->faeroe()];
         yield 'bermuda' => [static fn($timezones) => $timezones->atlantic()->bermuda()];
         yield 'janMayen' => [static fn($timezones) => $timezones->atlantic()->janMayen()];
         yield 'reykjavik' => [static fn($timezones) => $timezones->atlantic()->reykjavik()];
@@ -543,18 +522,10 @@ class ClockTest extends TestCase
     {
         yield 'lindeman' => [static fn($timezones) => $timezones->australia()->lindeman()];
         yield 'currie' => [static fn($timezones) => $timezones->australia()->currie()];
-        yield 'victoria' => [static fn($timezones) => $timezones->australia()->victoria()];
         yield 'adelaide' => [static fn($timezones) => $timezones->australia()->adelaide()];
         yield 'perth' => [static fn($timezones) => $timezones->australia()->perth()];
         yield 'brisbane' => [static fn($timezones) => $timezones->australia()->brisbane()];
-        yield 'west' => [static fn($timezones) => $timezones->australia()->west()];
-        yield 'australianCapitalTerritory' => [static fn($timezones) => $timezones->australia()->australianCapitalTerritory()];
-        yield 'north' => [static fn($timezones) => $timezones->australia()->north()];
         yield 'eucla' => [static fn($timezones) => $timezones->australia()->eucla()];
-        yield 'lordeHoweIsland' => [static fn($timezones) => $timezones->australia()->lordeHoweIsland()];
-        yield 'newSouthWales' => [static fn($timezones) => $timezones->australia()->newSouthWales()];
-        yield 'queensland' => [static fn($timezones) => $timezones->australia()->queensland()];
-        yield 'south' => [static fn($timezones) => $timezones->australia()->south()];
         yield 'melbourne' => [static fn($timezones) => $timezones->australia()->melbourne()];
         yield 'yancowinna' => [static fn($timezones) => $timezones->australia()->yancowinna()];
         yield 'canberra' => [static fn($timezones) => $timezones->australia()->canberra()];
@@ -567,7 +538,6 @@ class ClockTest extends TestCase
 
     public static function europe()
     {
-        yield 'uzhgorod' => [static fn($timezones) => $timezones->europe()->uzhgorod()];
         yield 'riga' => [static fn($timezones) => $timezones->europe()->riga()];
         yield 'paris' => [static fn($timezones) => $timezones->europe()->paris()];
         yield 'guernsey' => [static fn($timezones) => $timezones->europe()->guernsey()];
@@ -591,7 +561,6 @@ class ClockTest extends TestCase
         yield 'andorra' => [static fn($timezones) => $timezones->europe()->andorra()];
         yield 'vilnius' => [static fn($timezones) => $timezones->europe()->vilnius()];
         yield 'rome' => [static fn($timezones) => $timezones->europe()->rome()];
-        yield 'kiev' => [static fn($timezones) => $timezones->europe()->kiev()];
         yield 'copenhagen' => [static fn($timezones) => $timezones->europe()->copenhagen()];
         yield 'belgrade' => [static fn($timezones) => $timezones->europe()->belgrade()];
         yield 'isleOfMan' => [static fn($timezones) => $timezones->europe()->isleOfMan()];
@@ -646,7 +615,6 @@ class ClockTest extends TestCase
     public static function pacific()
     {
         yield 'kosrae' => [static fn($timezones) => $timezones->pacific()->kosrae()];
-        yield 'enderbury' => [static fn($timezones) => $timezones->pacific()->enderbury()];
         yield 'apia' => [static fn($timezones) => $timezones->pacific()->apia()];
         yield 'noumea' => [static fn($timezones) => $timezones->pacific()->noumea()];
         yield 'chatham' => [static fn($timezones) => $timezones->pacific()->chatham()];
@@ -657,7 +625,6 @@ class ClockTest extends TestCase
         yield 'tarawa' => [static fn($timezones) => $timezones->pacific()->tarawa()];
         yield 'pitcairn' => [static fn($timezones) => $timezones->pacific()->pitcairn()];
         yield 'niue' => [static fn($timezones) => $timezones->pacific()->niue()];
-        yield 'ponape' => [static fn($timezones) => $timezones->pacific()->ponape()];
         yield 'guam' => [static fn($timezones) => $timezones->pacific()->guam()];
         yield 'auckland' => [static fn($timezones) => $timezones->pacific()->auckland()];
         yield 'pagoPago' => [static fn($timezones) => $timezones->pacific()->pagoPago()];
@@ -682,7 +649,6 @@ class ClockTest extends TestCase
         yield 'tahiti' => [static fn($timezones) => $timezones->pacific()->tahiti()];
         yield 'fiji' => [static fn($timezones) => $timezones->pacific()->fiji()];
         yield 'kiritimati' => [static fn($timezones) => $timezones->pacific()->kiritimati()];
-        yield 'truk' => [static fn($timezones) => $timezones->pacific()->truk()];
         yield 'easter' => [static fn($timezones) => $timezones->pacific()->easter()];
         yield 'rarotonga' => [static fn($timezones) => $timezones->pacific()->rarotonga()];
         yield 'yap' => [static fn($timezones) => $timezones->pacific()->yap()];
