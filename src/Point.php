@@ -318,6 +318,6 @@ final class Point
         }
 
         /** @psalm-suppress ImpureMethodCall */
-        return \DateInterval::createFromDateString(\implode(' + ', $parts)) ?: null;
+        return \DateInterval::createFromDateString(\implode(' + ', $parts));
     }
 }
