@@ -45,6 +45,7 @@ final class Point
     #[\NoDiscard]
     public static function now(): self
     {
+        /** @psalm-suppress ImpureMethodCall */
         $now = new \DateTimeImmutable('now');
         $highResolution = HighResolution::now();
 

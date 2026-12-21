@@ -15,7 +15,10 @@ final class Year
     private function __construct(int $year)
     {
         $this->year = $year;
-        /** @var 365|366 */
+        /**
+         * @psalm-suppress ImpureMethodCall
+         * @var 365|366
+         */
         $this->days = ((int) (new \DateTimeImmutable("{$year}-12-31T00:00:00"))->format('z')) + 1;
     }
 
