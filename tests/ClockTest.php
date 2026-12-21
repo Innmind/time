@@ -533,7 +533,6 @@ class ClockTest extends TestCase
         yield 'darwin' => [static fn($timezones) => $timezones->australia()->darwin()];
         yield 'hobart' => [static fn($timezones) => $timezones->australia()->hobart()];
         yield 'brokenHill' => [static fn($timezones) => $timezones->australia()->brokenHill()];
-        yield 'tasmania' => [static fn($timezones) => $timezones->australia()->tasmania()];
     }
 
     public static function europe()
@@ -575,7 +574,6 @@ class ClockTest extends TestCase
         yield 'bratislava' => [static fn($timezones) => $timezones->europe()->bratislava()];
         yield 'sanMarino' => [static fn($timezones) => $timezones->europe()->sanMarino()];
         yield 'busingen' => [static fn($timezones) => $timezones->europe()->busingen()];
-        yield 'zaporozhye' => [static fn($timezones) => $timezones->europe()->zaporozhye()];
         yield 'chisinau' => [static fn($timezones) => $timezones->europe()->chisinau()];
         yield 'brussels' => [static fn($timezones) => $timezones->europe()->brussels()];
         yield 'luxembourg' => [static fn($timezones) => $timezones->europe()->luxembourg()];
