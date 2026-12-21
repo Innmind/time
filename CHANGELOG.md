@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- `Innmind\Time\Point::toNative()`
+
 ## 1.3.0 - 2026-08-23
 
 ### Added

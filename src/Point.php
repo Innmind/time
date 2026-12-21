@@ -242,6 +242,11 @@ final class Point
         return $this->date > $point->date;
     }
 
+    public function toNative(): \DateTimeImmutable
+    {
+        return $this->date;
+    }
+
     #[\NoDiscard]
     public function toString(): string
     {
