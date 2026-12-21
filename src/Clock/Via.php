@@ -73,6 +73,7 @@ final class Via implements Implementation
         }
 
         if ($datetime === false) {
+            /** @psalm-suppress ImpureMethodCall */
             $lastErrors = \DateTimeImmutable::getLastErrors();
             $warnings = \implode(', ', \array_values($lastErrors['warnings'] ?? []));
             $errors = \implode(', ', \array_values($lastErrors['errors'] ?? []));

@@ -28,6 +28,7 @@ final class HighResolution
     public static function now(): self
     {
         /**
+         * @psalm-suppress ImpureFunctionCall
          * @var int<0, max> $seconds
          * @var int<0, 999_999_999> $nanoseconds
          */
